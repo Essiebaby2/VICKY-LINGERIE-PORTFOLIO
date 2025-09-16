@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 0;
+  text-align: center;
+  background-color: #000; /* black background */
+  color: #d4af37; /* gold text */
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: #000;
+}
+
+.logo {
+  width: 120px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #d4af37;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+}
+
+#products {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.product-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.product-gallery img {
+  width: 200px;
+  border-radius: 10px;
+  border: 2px solid #d4af37;
+}
+
+#video {
+  padding: 40px;
+  text-align: center;
+}
+
+video {
+  border: 3px solid #d4af37;
+  border-radius: 10px;
+}
+
+#contact {
+  padding: 40px;
+  text-align: center;  
+}
+
+#contact p {
+  margin: 10px 0;
+  font-size: 1.2rem;
+}
+
+#contact a {
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#contact a:hover {
+  color: #fff;
+}
+
+#audioPlayer,
+#vickyAudio {
+  width: 300px;                 /* size of player */
+  background-color: black;      /* black background */
+  border: 2px solid gold;       /* gold border */
+  border-radius: 8px;           /* soft edges */
+  padding: 5px;                 /* little inner space */
+}
+
+/* try to style the built-in controls */
+#audioPlayer::-webkit-media-controls-panel,
+#vickyAudio::-webkit-media-controls-panel {
+  background-color: black;  /* black behind the buttons */
+  color: gold;
+}
+
+
+#vickyAudio::-webkit-media-controls-play-button {
+  background-color: gold;
+  border-radius: 50%;
+}
+
+/* change the time slider color on Chrome */
+#vickyAudio::-webkit-media-controls-timeline {
+  background-color: gold;
+}
+
+
